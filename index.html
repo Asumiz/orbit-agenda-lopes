@@ -203,6 +203,69 @@
   .form-btns{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
   select.inp{appearance:none}
 
+  /* ---------- dashboard do dono ---------- */
+  .owner-tabs{display:flex;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:5px;margin-bottom:16px;max-width:480px}
+  .owner-tab{flex:1;min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);font-weight:800;font-size:14.5px;padding:10px}
+  .owner-tab[aria-pressed="true"]{background:var(--brass);color:var(--brass-ink)}
+  .dash-note{color:var(--faint);font-size:12.5px;margin:-4px 0 14px;line-height:1.55}
+  .dash-note b{color:var(--muted)}
+  .dash-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .kpi.hero{border-color:rgba(201,162,39,.55);background:linear-gradient(180deg,rgba(201,162,39,.13),rgba(201,162,39,.03))}
+  .kpi .lbl{color:var(--muted);font-size:12.5px;font-weight:700}
+  .kpi b{display:block;font-size:26px;line-height:1.1;margin-top:5px}
+  .kpi.hero b{color:var(--brass2);font-size:29px}
+  .kpi .sub{color:var(--faint);font-size:12px;margin-top:7px;line-height:1.5}
+  .delta{display:inline-block;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;margin-top:8px;white-space:nowrap}
+  .delta.up{background:rgba(63,158,99,.16);color:#5fc98a;border:1px solid rgba(63,158,99,.45)}
+  .delta.down{background:rgba(179,64,46,.16);color:#e88a76;border:1px solid rgba(179,64,46,.5)}
+  .dash-panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;margin-bottom:14px}
+  .dash-panel h3{margin:0;font-size:16.5px}
+  .dash-panel .panel-sub{color:var(--muted);font-size:13px;margin:4px 0 16px;line-height:1.55}
+  .chart{display:flex;align-items:flex-end;gap:10px;height:190px}
+  .chart .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+  .chart .val{font-size:12.5px;font-weight:800;color:var(--cream);white-space:nowrap;margin-bottom:6px}
+  .chart .bar{width:100%;max-width:58px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#8a6d1f,#5e4a14);border:1px solid rgba(201,162,39,.35);border-bottom:0;min-height:6px}
+  .chart .col.best .bar{background:linear-gradient(180deg,var(--brass2),var(--brass));border-color:var(--brass2)}
+  .chart .col.best .val{color:var(--brass2)}
+  .chart .col.today .bar{outline:2px solid rgba(243,234,217,.55);outline-offset:2px}
+  .chart-axis{display:flex;gap:10px;border-top:1px solid var(--line2);padding-top:9px}
+  .chart-axis .col{flex:1;text-align:center;min-width:0}
+  .chart-axis .dow{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.4px}
+  .chart-axis .dow span{color:var(--brass2)}
+  .chart-axis small{display:block;color:var(--faint);font-size:11px;margin-top:2px;line-height:1.5;white-space:nowrap}
+  .dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .svc-row{margin-bottom:14px}
+  .svc-row:last-child{margin-bottom:2px}
+  .svc-row .top{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:6px;flex-wrap:wrap}
+  .svc-row .top b{font-weight:800}
+  .svc-row .top span{color:var(--muted);font-size:13px;text-align:right}
+  .svc-track{height:10px;border-radius:5px;background:var(--panel2);overflow:hidden}
+  .svc-fill{height:100%;border-radius:5px;background:#8a6d1f}
+  .svc-row.best .svc-fill{background:linear-gradient(90deg,var(--brass),var(--brass2))}
+  .svc-row.best .top b{color:var(--brass2)}
+  .cmp-row{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .cmp-row:last-child{border-bottom:0;padding-bottom:2px}
+  .cmp-row .what{color:var(--muted)}
+  .cmp-row .nums{text-align:right}
+  .cmp-row .nums b{display:block;font-size:15px}
+  .cmp-row .nums small{color:var(--faint);font-size:11.5px}
+  .cmp-row .delta{margin-top:0}
+  .insights{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .insight{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+  .insight b{color:var(--cream)}
+  .insight .ic{color:var(--brass2);margin-bottom:8px;display:block}
+  @media (max-width:640px){
+    .dash-kpis{grid-template-columns:1fr 1fr}
+    .dash-grid{grid-template-columns:1fr}
+    .insights{grid-template-columns:1fr}
+    .chart{gap:6px;height:165px}
+    .chart .val{font-size:11px}
+    .chart-axis{gap:6px}
+    .kpi b{font-size:23px}
+    .kpi.hero b{font-size:25px}
+  }
+
   /* ---------- whatsapp ---------- */
   .wa-screen{background:var(--wa-bg);display:flex;flex-direction:column;min-height:640px;max-height:820px;border-radius:34px;overflow:hidden}
   .wa-head{background:#1f2c34;padding:12px 14px;display:flex;align-items:center;gap:11px}
@@ -283,7 +346,7 @@
     <button class="tab" role="tab" id="tab-whats" aria-selected="false" data-view="whats"><span class="n">3</span>WhatsApp<span class="dot"></span></button>
     <button class="reset" id="btn-reset" type="button">↺ Reiniciar apresentação</button>
   </nav>
-  <p class="hint">Roteiro da demo: <b>agende como cliente</b> na tela 1 → veja cair na <b>agenda do dono</b> na tela 2 → mostre a <b>confirmação e o lembrete no WhatsApp</b> na tela 3. As três telas compartilham a mesma agenda.</p>
+  <p class="hint">Roteiro da demo: <b>agende como cliente</b> na tela 1 → veja cair na <b>agenda do dono</b> e subir no <b>dashboard da semana</b> na tela 2 → mostre a <b>confirmação e o lembrete no WhatsApp</b> na tela 3. As três telas compartilham a mesma agenda.</p>
 
   <!-- ================= CLIENTE ================= -->
   <section class="view active" id="view-cliente" aria-label="Tela do cliente">
@@ -387,6 +450,12 @@
         </div>
       </div>
 
+      <div class="owner-tabs" role="group" aria-label="Agenda ou dashboard">
+        <button class="owner-tab" id="owntab-agenda" type="button" aria-pressed="true">Agenda do dia</button>
+        <button class="owner-tab" id="owntab-dash" type="button" aria-pressed="false">Dashboard da semana</button>
+      </div>
+
+      <div id="owner-agenda-wrap">
       <div class="form-panel" id="manual-panel">
         <h3>Lançar agendamento manual</h3>
         <p>Cliente ligou ou chamou no balcão? Lance aqui e o horário some da página de agendamento na hora.</p>
@@ -430,6 +499,31 @@
       <div class="agenda">
         <div class="agenda-head"><b id="agenda-title"></b><span id="agenda-sub"></span></div>
         <div id="agenda-list"></div>
+      </div>
+      </div><!-- /owner-agenda-wrap -->
+
+      <div id="owner-dash" hidden>
+        <p class="dash-note"><b id="dash-week-label"></b> · Números de demonstração — agendamentos feitos nesta apresentação entram na conta na hora.</p>
+        <div class="dash-kpis" id="dash-kpis"></div>
+        <div class="dash-panel">
+          <h3>Ganhos por dia</h3>
+          <p class="panel-sub">Receita de cada dia, respeitando o horário de funcionamento da casa. Domingo a barbearia fecha — e o cliente nem consegue escolher esse dia.</p>
+          <div class="chart" id="dash-chart" role="img" aria-label="Gráfico de barras com a receita de segunda a sábado"></div>
+          <div class="chart-axis" id="dash-axis"></div>
+        </div>
+        <div class="dash-grid">
+          <div class="dash-panel">
+            <h3>Serviço mais vendido</h3>
+            <p class="panel-sub" id="dash-best-svc"></p>
+            <div id="dash-services"></div>
+          </div>
+          <div class="dash-panel">
+            <h3>Comparado à semana anterior</h3>
+            <p class="panel-sub">Semana passada, também de segunda a sábado.</p>
+            <div id="dash-compare"></div>
+          </div>
+        </div>
+        <div class="insights" id="dash-insights"></div>
       </div>
     </div>
   </section>
@@ -729,7 +823,148 @@
     if(b.waConfirmed) return '<span class="chip ok">Confirmado no WhatsApp</span>';
     return '<span class="chip wait">Aguardando confirmação</span>';
   }
+  /* dashboard da semana (números de demonstração + agendamentos feitos na demo) */
+  var WEEK_BASE=[ /* seg..sáb: atendimentos por serviço */
+    {wd:1,corte:3,barba:2,combo:3,faltas:0},
+    {wd:2,corte:3,barba:3,combo:3,faltas:1},
+    {wd:3,corte:4,barba:2,combo:4,faltas:0},
+    {wd:4,corte:4,barba:3,combo:4,faltas:1},
+    {wd:5,corte:5,barba:4,combo:6,faltas:1},
+    {wd:6,corte:5,barba:3,combo:5,faltas:0}
+  ];
+  var WEEK_PREV={receita:2310,atend:59,faltas:6};
+  var WEEK_BASE_ONLINE=38, WEEK_BASE_CONFIRMED=11;
+  var ownerTab="agenda";
+  function fmtInt(v){ return "R$ "+String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g,"."); }
+  function fmtPct(v){ return (v>=0?"+":"−")+Math.abs(v).toFixed(1).replace(".",",")+"%"; }
+  function deltaChip(pct,invert,suffix){
+    var good=invert?pct<0:pct>0;
+    var arrow=pct>=0?"↑":"↓";
+    var txt=(pct>=0?"+":"−")+Math.abs(pct).toFixed(1).replace(".",",")+(suffix||"%");
+    return '<span class="delta '+(good?"up":"down")+'">'+arrow+" "+txt+'</span>';
+  }
+  function showOwnerTab(name){
+    ownerTab=name;
+    document.getElementById("owntab-agenda").setAttribute("aria-pressed",name==="agenda"?"true":"false");
+    document.getElementById("owntab-dash").setAttribute("aria-pressed",name==="dash"?"true":"false");
+    document.getElementById("owner-agenda-wrap").hidden=name!=="agenda";
+    document.getElementById("owner-dash").hidden=name!=="dash";
+    if(name==="dash") renderDashboard();
+  }
+  document.getElementById("owntab-agenda").addEventListener("click",function(){ showOwnerTab("agenda"); });
+  document.getElementById("owntab-dash").addEventListener("click",function(){ showOwnerTab("dash"); });
+
+  function renderDashboard(){
+    var week=WEEK_BASE.map(function(d){
+      return {wd:d.wd,corte:d.corte,barba:d.barba,combo:d.combo,faltas:d.faltas};
+    });
+    var online=WEEK_BASE_ONLINE;
+    bookings.forEach(function(b){
+      if(b.id.indexOf("seed")===0) return; /* só o que foi agendado durante a demo */
+      var idx=parseIso(b.date).getDay()-1;
+      if(idx<0||idx>5) return;
+      if(b.status==="confirmado"||b.status==="atendido"){
+        week[idx][b.service]++;
+        if(b.origin==="online") online++;
+      } else if(b.status==="falta"){
+        week[idx].faltas++;
+      }
+    });
+    var price={corte:svc("corte").price,barba:svc("barba").price,combo:svc("combo").price};
+    week.forEach(function(d){
+      d.atend=d.corte+d.barba+d.combo;
+      d.receita=d.corte*price.corte+d.barba*price.barba+d.combo*price.combo;
+    });
+    var receita=week.reduce(function(t,d){return t+d.receita;},0);
+    var atend=week.reduce(function(t,d){return t+d.atend;},0);
+    var faltas=week.reduce(function(t,d){return t+d.faltas;},0);
+    var ticket=atend?receita/atend:0;
+    var taxaFalta=(atend+faltas)?faltas/(atend+faltas)*100:0;
+    var prevTicket=WEEK_PREV.receita/WEEK_PREV.atend;
+    var prevTaxa=WEEK_PREV.faltas/(WEEK_PREV.atend+WEEK_PREV.faltas)*100;
+    var dReceita=(receita/WEEK_PREV.receita-1)*100;
+    var dAtend=(atend/WEEK_PREV.atend-1)*100;
+    var dTicket=(ticket/prevTicket-1)*100;
+
+    /* datas da semana atual (seg a sáb) */
+    var today=new Date(); today.setHours(0,0,0,0);
+    var monday=new Date(today); monday.setDate(today.getDate()-((today.getDay()+6)%7));
+    var saturday=new Date(monday); saturday.setDate(monday.getDate()+5);
+    document.getElementById("dash-week-label").textContent=
+      "Semana de "+monday.getDate()+" de "+MON[monday.getMonth()]+" a "+saturday.getDate()+" de "+MON[saturday.getMonth()];
+
+    document.getElementById("dash-kpis").innerHTML=
+        '<div class="kpi hero"><span class="lbl">Ganhos da semana</span><b>'+fmtMoney(receita)+'</b>'
+      + deltaChip(dReceita,false)
+      + '<div class="sub">contra '+fmtInt(WEEK_PREV.receita)+' da semana passada</div></div>'
+      + '<div class="kpi"><span class="lbl">Atendimentos</span><b>'+atend+'</b>'
+      + deltaChip(dAtend,false)
+      + '<div class="sub">clientes atendidos de seg a sáb</div></div>'
+      + '<div class="kpi"><span class="lbl">Ticket médio</span><b>'+fmtMoney(ticket)+'</b>'
+      + deltaChip(dTicket,false)
+      + '<div class="sub">por cliente que sentou na cadeira</div></div>'
+      + '<div class="kpi"><span class="lbl">Taxa de falta</span><b>'+taxaFalta.toFixed(1).replace(".",",")+'%</b>'
+      + deltaChip(taxaFalta-prevTaxa,true," p.p.")
+      + '<div class="sub">'+faltas+(faltas===1?" falta":" faltas")+' · '+WEEK_BASE_CONFIRMED+' confirmaram pelo lembrete do WhatsApp</div></div>';
+
+    /* gráfico de barras */
+    var maxReceita=Math.max.apply(null,week.map(function(d){return d.receita;}));
+    var bestIdx=0;
+    week.forEach(function(d,i){ if(d.receita>week[bestIdx].receita) bestIdx=i; });
+    document.getElementById("dash-chart").innerHTML=week.map(function(d,i){
+      var pct=Math.max(6,Math.round(d.receita/maxReceita*100));
+      return '<div class="col'+(i===bestIdx?" best":"")+(d.wd===today.getDay()?" today":"")+'" title="'+WD_FULL[d.wd]+': '+fmtInt(d.receita)+' · '+d.atend+' atendimentos">'
+        +'<span class="val">'+fmtInt(d.receita)+'</span>'
+        +'<div class="bar" style="height:'+pct+'%"></div></div>';
+    }).join("");
+    document.getElementById("dash-axis").innerHTML=week.map(function(d,i){
+      var date=new Date(monday); date.setDate(monday.getDate()+i);
+      var h=HOURS[d.wd];
+      return '<div class="col"><div class="dow">'+WD[d.wd]+' <span>'+date.getDate()+'</span></div>'
+        +'<small>'+(h[0]/60)+'h–'+(h[1]/60)+'h</small>'
+        +'<small>'+d.atend+' clientes</small></div>';
+    }).join("");
+
+    /* serviço mais vendido */
+    var svcTotals=SERVICES.map(function(s){
+      var n=week.reduce(function(t,d){return t+d[s.id];},0);
+      return {id:s.id,name:s.name,n:n,receita:n*s.price};
+    }).sort(function(a,b){return b.n-a.n;});
+    var best=svcTotals[0];
+    document.getElementById("dash-best-svc").innerHTML=
+      "<b style='color:var(--cream)'>"+esc(best.name)+"</b> lidera a semana: "+best.n+" atendimentos e "+fmtInt(best.receita)
+      +" — "+Math.round(best.receita/receita*100)+"% de tudo que entrou.";
+    document.getElementById("dash-services").innerHTML=svcTotals.map(function(s,i){
+      return '<div class="svc-row'+(i===0?" best":"")+'"><div class="top"><b>'+esc(s.name)+'</b>'
+        +'<span>'+s.n+' atendimentos · '+fmtInt(s.receita)+'</span></div>'
+        +'<div class="svc-track"><div class="svc-fill" style="width:'+Math.round(s.n/best.n*100)+'%"></div></div></div>';
+    }).join("");
+
+    /* comparação com a semana anterior */
+    function cmpRow(what,now,prev,chip){
+      return '<div class="cmp-row"><span class="what">'+what+'</span>'
+        +'<span class="nums"><b>'+now+'</b><small>semana passada: '+prev+'</small></span>'+chip+'</div>';
+    }
+    document.getElementById("dash-compare").innerHTML=
+        cmpRow("Receita",fmtInt(receita),fmtInt(WEEK_PREV.receita),deltaChip(dReceita,false))
+      + cmpRow("Atendimentos",atend,WEEK_PREV.atend,deltaChip(dAtend,false))
+      + cmpRow("Ticket médio",fmtMoney(ticket),fmtMoney(prevTicket),deltaChip(dTicket,false))
+      + cmpRow("Taxa de falta",taxaFalta.toFixed(1).replace(".",",")+"%",prevTaxa.toFixed(1).replace(".",",")+"%",deltaChip(taxaFalta-prevTaxa,true," p.p."));
+
+    /* insights */
+    var sex=week[4], sab=week[5];
+    var onlinePct=Math.round(online/atend*100);
+    document.getElementById("dash-insights").innerHTML=
+        '<div class="insight"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>'
+      + '<b>Sexta é o dia forte:</b> '+fmtInt(sex.receita)+' com a casa aberta até às 20h. O pico fica entre 17h e 19h, quando o pessoal sai do trabalho.</div>'
+      + '<div class="insight"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7L12.5 18.5"/></svg></span>'
+      + '<b>'+onlinePct+'% vieram pelo link</b> de agendamento ('+online+' de '+atend+'). É cliente marcando sozinho, sem o dono parar o corte pra responder mensagem.</div>'
+      + '<div class="insight"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>'
+      + '<b>Sábado lota rápido:</b> '+sab.atend+' clientes em 7h de funcionamento, a maior ocupação por hora da semana. Quem deixa pra última hora fica sem horário.</div>';
+  }
+
   function renderOwner(){
+    renderDashboard();
     var d=parseIso(ownerDate), h=HOURS[d.getDay()];
     /* dias */
     document.getElementById("owner-days").innerHTML=days.map(function(dd){
@@ -839,7 +1074,7 @@
         renderOwner();
       });
     });
-    if(highlightId){
+    if(highlightId && ownerTab==="agenda"){
       var el=list.querySelector(".is-new");
       if(el) setTimeout(function(){ el.scrollIntoView({behavior:"smooth",block:"center"}); },60);
     }
@@ -866,7 +1101,7 @@
   document.getElementById("m-service").addEventListener("change",function(e){
     fillTimeSelect(document.getElementById("m-time"), svc(e.target.value).dur, null);
   });
-  document.getElementById("btn-open-manual").addEventListener("click",function(){ openManual(null); });
+  document.getElementById("btn-open-manual").addEventListener("click",function(){ showOwnerTab("agenda"); openManual(null); });
   document.getElementById("btn-cancel-manual").addEventListener("click",function(){
     document.getElementById("manual-panel").classList.remove("open");
   });
@@ -896,7 +1131,7 @@
     fillTimeSelect(document.getElementById("b-time"), 30, null);
     panel.scrollIntoView({behavior:"smooth",block:"center"});
   }
-  document.getElementById("btn-open-block").addEventListener("click",openBlock);
+  document.getElementById("btn-open-block").addEventListener("click",function(){ showOwnerTab("agenda"); openBlock(); });
   document.getElementById("btn-cancel-block").addEventListener("click",function(){
     document.getElementById("block-panel").classList.remove("open");
   });
@@ -993,6 +1228,7 @@
     document.getElementById("btn-to-step2").disabled=true;
     document.getElementById("manual-panel").classList.remove("open");
     document.getElementById("block-panel").classList.remove("open");
+    showOwnerTab("agenda");
     renderServices(); renderOwner(); renderWhats(false); setStep(1);
     showView("cliente");
     toast("Apresentação reiniciada");
